@@ -1,0 +1,8 @@
+{
+  "name": "zero-knowledge-prover-typescript-core-4709",
+  "version": "1.0.0",
+  "dependencies": {
+    "express": "^4.18",
+    "prisma": "^5.0"
+  }
+}
